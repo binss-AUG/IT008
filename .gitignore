@@ -1,0 +1,20 @@
+# File .gitignore CHUNG cho TẤT CẢ Solution
+# Đặt ở thư mục gốc (Thư_Mục_Lớn)
+
+# Build results - Loại bỏ thư mục bin và obj ở BẤT KỲ đâu trong repo
+# Ký tự '/' ở cuối chỉ áp dụng cho thư mục
+**/[Bb]in/
+**/[Oo]bj/
+
+# User-specific files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Visual Studio 2017+ cache directory (thường nằm ở root của solution)
+.vs/
+
+# NuGet packages
+*.nupkg
+**/packages/
